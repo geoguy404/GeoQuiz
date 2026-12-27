@@ -1,0 +1,76 @@
+
+{
+    "south_american_countries": [
+        {
+            "name": "Peru",
+            "flag": "img/flags/Flag_of_Peru.svg.png",
+            "capital": "Lima"
+        },
+        {
+            "name": "Brazil",
+            "flag": "img/flags/Flag_of_Brazil.svg.png",
+            "capital": "Brasília"
+        },
+        {
+            "name": "Argentina",
+            "flag": "img/flags/Flag_of_Argentina.svg.png",
+            "capital": "Buenos Aires"
+        },
+        {
+            "name": "Colombia",
+            "flag": "img/flags/Flag_of_Colombia.svg.png",
+            "capital": "Bogotá"
+        },
+        {
+            "name": "Chile",
+            "flag": "img/flags/Flag_of_Chile.svg.png",
+            "capital": "Santiago"
+        },
+        {
+            "name": "Mexico",
+            "flag": "img/flags/Flag_of_Mexico.svg.png",
+            "capital": "Mexico City"
+        },
+        {
+            "name": "Venezuela",
+            "flag": "img/flags/Flag_of_Venezuela.svg.png",
+            "capital": "Caracas"
+        },
+        {
+            "name": "Ecuador",
+            "flag": "img/flags/Flag_of_Ecuador.svg.png",
+            "capital": "Quito"
+        },
+        {
+            "name": "Bolivia",
+            "flag": "img/flags/Flag_of_Bolivia.svg.png",
+            "capital": "Sucre"
+        },
+        {
+            "name": "Paraguay",
+            "flag": "img/flags/Flag_of_Paraguay.svg.png",
+            "capital": "Asunción"
+        },
+        {
+            "name": "Uruguay",
+            "flag": "img/flags/Flag_of_Uruguay.svg.png",
+            "capital": "Montevideo"
+        },
+        {
+            "name": "Guyana",
+            "flag": "img/flags/Flag_of_Guyana.svg.png",
+            "capital": "Georgetown"
+        },
+        {
+            "name": "Suriname",
+            "flag": "img/flags/Flag_of_Suriname.svg.png",
+            "capital": "Paramaribo"
+        },
+        {
+            "name": "French Guiana",
+            "flag": "img/flags/Flag_of_French_Guiana.svg.png",
+            "capital": "Cayenne"
+        }
+    ]   
+
+}
