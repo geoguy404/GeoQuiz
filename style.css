@@ -3,6 +3,10 @@
   --panel-color: #2f2f2f;
   --secondary-color: #fff;
   --accent-color: #51acbd;
+
+  --true-color: #12ff34;
+  --false-color: #f41023;
+
   --font-family: sans-serif;
   --line: #ffffff20;
   color-scheme: dark;
@@ -62,4 +66,9 @@ main {
 .answer:hover {
   background-color: var(--accent-color);
   cursor: pointer;
+}
+
+.answer:disabled {
+  color: var(--secondary-color);
+  cursor: not-allowed;
 }
